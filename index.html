@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#e9efe3">
+  <title>For Jekay ♡ | Our First Monthsary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="floating-hearts" id="floatingHearts"></div>
+
+  <section class="welcome-screen" id="welcomeScreen">
+    <div class="welcome-content">
+      <span class="small-label">A LITTLE SOMETHING FOR YOU</span>
+      <div class="welcome-flower">🌼</div>
+      <h1>For my dearest<br><span>Jekay</span></h1>
+      <p>A little website filled with love, memories, and everything I want you to know.</p>
+      <button class="main-button" id="openButton">Open your surprise ♡</button>
+      <span class="welcome-footer">Made with love, just for you.</span>
+    </div>
+  </section>
+
+  <main id="mainContent" class="hidden">
+    <nav class="navbar">
+      <a href="#home" class="logo">J + M <span>♡</span></a>
+      <div class="nav-links">
+        <a href="#story">Our Story</a><a href="#memories">Memories</a>
+        <a href="#reasons">Reasons</a><a href="#letter">My Letter</a>
+      </div>
+    </nav>
+
+    <section class="hero section" id="home">
+      <span class="small-label">NOVEMBER 27, 2026 — OUR BEGINNING</span>
+      <div class="hero-flower">🌼</div>
+      <h1>One Month of<br><span>Us.</span></h1>
+      <p>To my favorite person, Jekay.<br>One month down, and so many beautiful moments still waiting for us.</p>
+      <a href="#story" class="main-button">Explore our story ♡</a>
+      <div class="scroll-note">SCROLL DOWN TO EXPLORE ↓</div>
+    </section>
+
+    <section class="countdown-section section">
+      <span class="small-label">A SPECIAL LITTLE DATE</span>
+      <h2>Our first monthsary</h2>
+      <p>December 27, 2026</p>
+      <div class="countdown" id="countdown">
+        <div><strong id="days">00</strong><span>Days</span></div>
+        <div><strong id="hours">00</strong><span>Hours</span></div>
+        <div><strong id="minutes">00</strong><span>Minutes</span></div>
+        <div><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
+      <p class="countdown-message" id="countdownMessage">Counting down to our special day. ♡</p>
+    </section>
+
+    <section class="section story-section" id="story">
+      <span class="small-label">WHERE IT ALL BEGAN</span>
+      <h2>Our little story</h2>
+      <div class="story-card">
+        <div class="story-date">NOVEMBER 27, 2026</div><div class="story-flower">🌷</div>
+        <h3>The day we became us.</h3>
+        <p>Every beautiful story has a beginning, and ours started on this special day. Maybe we don't know everything about what the future holds, but I'm grateful that our paths crossed.</p>
+      </div>
+      <div class="story-card">
+        <div class="story-date">ONE MONTH LATER</div><div class="story-flower">💗</div>
+        <h3>Still choosing us.</h3>
+        <p>One month of learning, understanding, laughing, and creating little memories. Thank you for being part of my days, Jekay.</p>
+      </div>
+    </section>
+
+    <section class="section memories-section" id="memories">
+      <span class="small-label">LITTLE MOMENTS, BIG MEANINGS</span>
+      <h2>Our memory garden</h2>
+      <p class="section-description">A collection of moments I want to keep forever.</p>
+      <div class="gallery">
+        <div class="memory-card"><img src="images/photo1.jpeg" alt="Our first memory"><div class="memory-caption">Our favorite moment ♡</div></div>
+        <div class="memory-card"><img src="images/photo2.jpeg" alt="A special moment"><div class="memory-caption">A day to remember 🌷</div></div>
+        <div class="memory-card"><img src="images/photo3.jpeg" alt="A happy memory"><div class="memory-caption">Your beautiful smile 💗</div></div>
+        <div class="memory-card"><img src="images/photo4.jpeg" alt="Another memory"><div class="memory-caption">Just another reason to smile</div></div>
+      </div>
+      <p class="gallery-note">More memories to come, my love. ♡</p>
+    </section>
+
+    <section class="section reasons-section" id="reasons">
+      <span class="small-label">A FEW THINGS I APPRECIATE</span>
+      <h2>Reasons why you're special</h2>
+      <p class="section-description">Tap each card. I have something to tell you.</p>
+      <div class="reasons-grid">
+        <button class="reason-card" data-message="Your smile can turn an ordinary day into something special."><span>🌼</span><strong>Your smile</strong><small>Tap to reveal ♡</small></button>
+        <button class="reason-card" data-message="I appreciate how you make time for us and for the little things."><span>💗</span><strong>Your kindness</strong><small>Tap to reveal ♡</small></button>
+        <button class="reason-card" data-message="I love how we can laugh, talk, and enjoy even the simplest moments."><span>🦋</span><strong>Your personality</strong><small>Tap to reveal ♡</small></button>
+        <button class="reason-card" data-message="Thank you for being you. You don't have to be perfect to be special to me."><span>🌷</span><strong>Simply being you</strong><small>Tap to reveal ♡</small></button>
+      </div>
+      <div class="reason-result" id="reasonResult">Choose a card to discover a little message. ♡</div>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <span class="small-label">A LETTER FROM MY HEART</span>
+      <h2>Dear Jekay,</h2>
+      <div class="letter-card">
+        <div class="letter-decoration">🌼</div>
+        <p>Happy first monthsary, my love!</p>
+        <p>I just want to take this opportunity to thank you for being part of my life. It has been one month since we started this journey together, and I want you to know how much I appreciate you.</p>
+        <p>I know that a relationship isn't always about perfect days. There will be misunderstandings, challenges, and moments when we need to understand each other more. But I hope we continue to communicate, grow, and choose to understand one another.</p>
+        <p>Thank you for the laughter, the little moments, and the happiness you bring. I may not always find the perfect words to express how I feel, but please know that you are appreciated.</p>
+        <p>This is only our first month, and I hope we get to create many more memories together. Let's take things one day at a time and enjoy this beautiful journey.</p>
+        <p class="letter-ending">Always remember that you're special to me.<br><br>With love,<br><strong>Your person ♡</strong></p>
+        <div class="letter-decoration">♡</div>
+      </div>
+    </section>
+
+    <section class="final-section section">
+      <div class="final-flower">🌼</div><span class="small-label">ONE LAST THING</span>
+      <h2>There's something<br> I want you to know.</h2>
+      <p>You are one of the sweetest parts of my story, Jekay.</p>
+      <button class="main-button" id="surpriseButton">Open your final surprise 🎁</button>
+      <div class="final-message hidden" id="finalMessage">
+        <h3>Happy 1st Monthsary! ♡</h3>
+        <p>One month may seem short, but it holds so many little reasons to be grateful. Here's to more laughter, memories, understanding, and beautiful days together.</p>
+        <div class="big-heart">💗</div>
+        <h2>I'm so lucky to have you, Jekay.</h2>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-flower">🌼</div><h3>Made with love for Jekay.</h3>
+      <p>November 27, 2026 — Forever in our memories.</p>
+      <p class="footer-small">A little website, a lot of love. ♡</p>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
